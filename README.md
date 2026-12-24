@@ -40,3 +40,10 @@ My journey in computer science has led me to develop a passion for cybersecurity
 - Implementation of a DevSecOps approach
 - Implementation of an ISPS for the Fintech ecosystem
 - SQL Compliance Audit & Data Protection (Law No. 29-2019, GDPR, ISO 27001)
+
+## Applied Cryptography & CTF
+
+### Congo Cybersecurity Challenge — Team 1995 (ANSSI CG, Dec 2026)
+- Report: [Applied_Cryptography_Technical_Study_Team_1995.pdf](https://github.com/Noryl/Projets/blob/main/Applied_Cryptography_Technical_Study_Team_1995.pdf)
+- Scope: Technical analysis and reproducible Python verification for challenges B4 (custom BIP39-like derivation), B6 (24-bit seed search & SHA-256 commitment check), and B8 (AES-128-CTR decryption & weak password derivation)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
+- Role: Individual cryptography lead for Team 1995 (analysis, hypotheses, scripts, and write-ups; AI assistance limited to editorial structuring and review)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span).
